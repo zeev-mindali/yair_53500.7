@@ -19,7 +19,7 @@ The page has three script blocks, in this order:
 2. A `<script type="module">` block that powers the AI chat. It calls `claude.use('sample')` and falls back to a message pointing visitors to email if that capability is unavailable. Its system instructions (`INSTR`) hold the only facts the assistant may use about Yair. Keep those facts in sync with the visible page text.
 3. A classic `<script>` block for the accessibility panel. Settings (text size, high contrast, link underlines, reduced motion) are stored in `localStorage` under the key `yair-a11y`, and are applied as classes on `<body>`: `zoom-1`, `zoom-2`, `hc`, `ul`, `still`.
 
-Visual styling is a single theme, glassmorphism: translucent `.glass` cards over a gradient background. The earlier neo-brutalist and basic styles are in git history only. The accessibility mode overrides this theme with `body.hc` rules, so any new glass component needs a matching high-contrast rule.
+Visual styling is a single theme, neumorphism: `.glass` cards (a legacy class name, kept for the cards) use the same light grey surface as the page, with raised and pressed box shadows defined by the `--out`, `--out-s` and `--in` variables. The earlier neo-brutalist and glassmorphism styles are in git history only. The accessibility mode overrides this theme with `body.hc` rules, so any new glass component needs a matching high-contrast rule.
 
 ## Publishing
 
